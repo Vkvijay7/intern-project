@@ -1,0 +1,169 @@
+*{
+    margin: 0;
+    border: 0;
+    padding: 0;
+    outline: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.nav{
+    display: flex;
+    height: 80px;
+    align-items: center;
+    justify-content: space-between;
+    padding-inline: 50px;
+    
+}
+
+.left-of-logo li{
+    padding: 10px;    
+}
+
+.t{
+    color: #2e30ac;
+    padding-right: 100px;
+    
+}
+li{
+    font-weight: bolder;
+}
+
+h1,li,ul{
+    display: inline;
+}
+
+#tag{
+    border-bottom: rgb(57, 32, 218);
+    border-style: solid;
+}
+
+.dropbtn {
+    background-color: #f8fffc;
+    color: rgb(16, 15, 15);
+    font-size: 16px;
+    padding: 5px 16px;
+    width: 150px;
+}
+
+.dd{
+    display: flex;
+    align-items: flex-start;
+    z-index: 1;
+    top: 0;
+    position: relative;
+    width: 450px;
+}
+
+.dropdown {
+    position: absolute;
+}
+
+.dropdown-2{
+    left: 150px; 
+}
+
+.dropdown-3{
+    left: 300px;
+}
+
+.dropdown-content {
+    display: flex;
+    visibility: hidden;
+    flex-direction: column;
+    background-color: #f1f1f1;
+    width: 150px;
+    
+}
+  
+.dropdown-content a{
+    color: black;
+    padding: 0px 16px;
+    text-decoration: none;
+    display: block;
+}
+  
+.dropdown-content a:hover {
+    text-decoration: underline;
+}
+  
+.dropdown:hover .dropdown-content {
+    visibility: visible;
+}
+  
+  .dropdown:hover .dropbtn {
+    background-color: #176cff;
+}
+
+.login-btn{
+    height: 30px;
+    width: 120px;
+    color: grey;
+    background-color: white;
+    border-radius: 5px;
+    border: 1px solid grey;
+    border-color: grey;
+    
+
+}
+.other{ 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 80px;
+    color: white;
+    padding-right: 50px;
+    height: 40px;
+    width: 100%;
+    background-color: #3e3b9e;
+    z-index: 0;
+}
+
+.other ul li{
+    padding: 25px;
+}
+ul li{
+ 
+    padding-right: 50px;
+    padding-left: 20px
+}
+
+.p{
+    margin-left: 200px;
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+    height: 500px;
+    width :500px;
+    display: inline;
+}
+.readmore-btn{
+    padding: 10px;
+    border-radius: 2px;
+    color: white;
+    font-size: medium;
+    background-color: rgb(26, 50, 232);
+}
+.img{
+
+    padding-left: 600px;
+    margin-bottom:200px;
+}
+.para{
+    display: inline;
+}
+
+.main{
+    display:flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-block: 75px;
+}
+.main-points{
+    margin: 30px;
+    margin-left: 3px;
+}
+.sec-img img
+{
+  width: 75%;
+}
